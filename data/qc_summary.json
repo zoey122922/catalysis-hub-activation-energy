@@ -1,0 +1,13 @@
+{
+  "policy": "Flags are heuristics, not corrections or proof of erroneous values. Values are preserved exactly. Review the original source publication before training.",
+  "count_by_flag": {
+    "publication_doi_missing": 22,
+    "absolute_activation_energy_gt_10_eV": 1,
+    "absolute_reaction_energy_gt_10_eV": 1,
+    "activation_energy_zero": 151,
+    "activation_energy_negative": 62
+  },
+  "reactions_flagged": 235,
+  "total_reactions": 1764,
+  "unparseable_trajdata_count": 0
+}

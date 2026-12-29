@@ -1,0 +1,22 @@
+{
+  "source": "https://api-catalysis-hub.slac.stanford.edu/graphql",
+  "exported_at_utc": "2026-12-29T09:47:12.940985+00:00",
+  "selection": "activationEnergy > 0 UNION activationEnergy <= 0; null excluded; values not modified",
+  "reaction_count": 1764,
+  "source_counts": {
+    "positive": 1551,
+    "nonpositive": 213
+  },
+  "positive": 1551,
+  "zero": 151,
+  "negative": 62,
+  "missing_reaction_energy": 0,
+  "reaction_count_with_structures": 1764,
+  "unique_structures": 3356,
+  "structures_with_trajdata": 3356,
+  "reaction_system_links": 6385,
+  "missing_structure_links": 0,
+  "publication_count": 34,
+  "activation_energy_min_eV": -2.465,
+  "activation_energy_max_eV": 481.827835888
+}
